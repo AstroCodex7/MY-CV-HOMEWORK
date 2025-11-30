@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 800px;
+    height: auto;
+    border: 2px solid #000000;
+    margin: 20px;
+    padding: 20px;
+}
+
+.header-box {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 0;
+    border-style: groove;
+}
+
+.cv-image {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cv-image img {
+    width: 100px;
+    height: 100px;
+    max-width: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #000000
+}
+
+.person-name-profession {
+    display: flex;
+    text-align: center;
+    flex-direction: row;
+}
+
+
+
+.cv-separator {
+    width: 30px;
+    height: 111px;
+    background-color: #000000;
+    margin: 0 10px;
+}
+
+
+
+.center {
+    display: flex;
+    gap: 2px;
+    padding: 20px 0;
+    margin: 20px;
+
+}
+
+.left-side {
+    width: 40%;
+    height: auto;
+    border-style: groove;
+}
+
+
+.skills {
+    text-align: right;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background: #fff;
+    background: linear-gradient(90deg, rgba(52, 224, 124, 1) 25%, rgba(54, 169, 214, 1) 76%);
+    height: 20px;
+    border-radius: 20px;
+    position: relative
+}
+
+.figma {
+    width: 80px;
+}
+
+.vscode {
+    width: 150px;
+}
+
+.photoshop {
+    width: 90px;
+}
+
+
+.right-side {
+    height: auto;
+    border-style: groove;
+}
+h2 {
+    padding: 5px;
+}
+.four-circles {
+    padding-top: 15px;
+    padding-left: 15px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 160px;
+    height: 160px;
+    position: relative;
+}
+
+.outer {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    padding: 10px;
+    background: linear-gradient(90deg, rgba(52, 224, 124, 1) 25%, rgba(54, 169, 214, 1) 76%);
+
+}
+
+.inner {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background-color: #fff;
+}
+
+.number {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 100px;
+}
+
+.history-section {
+    padding: 20px;
+}
+
